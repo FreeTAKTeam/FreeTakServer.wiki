@@ -1,7 +1,8 @@
 # Welcome to the TAKLib documentation!
 TAKLib is a library to emulate TAKServer connections in python 3.
 
-* Introduction
-* Getting Started
-    * Installing and running TAKLib
-    [...]
+* [Introduction](https://github.com/Tapawingo/TAKlib/wiki/Introduction)
+* [Getting started](https://github.com/Tapawingo/TAKlib/wiki/Getting-Started)
+    * [Installing and using TAKLib](https://github.com/Tapawingo/TAKlib/wiki/Getting-Started#installing-and-using-taklib)
+    
+[...]
