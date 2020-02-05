@@ -15,7 +15,7 @@ from TAKlib import TAK
 ```
 This will import the TAK class from TAKLib into your project. This means that you can now make a new server instance with:
 ```python
-TAKServer = TAK("172.21.1.166", 8087)
+TAKServer = TAK(hostAddress, port)
 ```
 
 ## Example Server
