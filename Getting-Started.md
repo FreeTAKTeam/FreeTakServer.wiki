@@ -37,11 +37,11 @@ While True:
     # Grab user input
     Inp = input("Command: ")
     
-    # If user enters "show clients" output connected clients
+    # If user enters "show clients", output connected clients
     if Inp == "show clients":
         print(str(TAKSock.getClients()))
 
-    # If user enters "stop" stop the server
+    # If user enters "stop", stop the server
     if Inp == "stop":
         prompt = input("Are you sure(y/n)? ")
         if prompt == "y":
