@@ -1,2 +1,2 @@
 # Introduction
-From the frustration of not being able to get my hands on the server files for TAK I decided to make my own TAK server. This server was extremely simple and buggy but it did the job of synchronizing TAK devices well enough. Thus I expanded on it and built a python library. The library is cross-platform and will work on Windows, Linux and Mac.
+From the frustration of not being able to get my hands on the server files for TAK I decided to make my own TAK server.  Thus I expanded on it and built a python library. The library is cross-platform and will work on Windows, Linux and Mac.
