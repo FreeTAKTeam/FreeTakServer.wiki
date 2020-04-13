@@ -1,5 +1,5 @@
 # Getting Started
-This chapter introduces some core concepts of TAKLib, including function annotations.
+This chapter introduces some core concepts of TAKLib, including function annotations. Need to be updated
 
 ## Installing and using TAKLib
 TAKLib requires Python 3.0 or later to run. Once you’ve installed Python 3, install TAKLib using git:
